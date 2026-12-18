@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "mkclient",
+  "version": "${version}",
+  "name": "МК-клієнт",
+  "description": "Візуальний клієнт: ClickGUI, HUD, зум, приціл, обведення блоків та інше.",
+  "authors": ["MK"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["com.mkclient.MKClient"] },
+  "mixins": ["mkclient.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
